@@ -1,9 +1,12 @@
-
 {
   "urls": [
     {
-      "url": "https://raw.githubusercontent.com/hang12-Z/tvbox/main/sites.json",
-      "name": "十条资源站合集"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hang12-Z/tvbox/main/normal.json",
+      "name": "普通资源合集"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hang12-Z/tvbox/main/adult.json",
+      "name": "成人资源合集（空）"
     }
   ]
 }
